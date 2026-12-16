@@ -7,6 +7,8 @@ description: |-
 
 # Artifactory Pipeline Provider
 
+~> **This provider is deprecated and no longer maintained.** JFrog Pipelines has reached End of Life (EOL) and is no longer supported, so this Terraform provider will receive no further updates, bug fixes, or security patches. Please do not use it for new projects, and plan to migrate any existing usage away from it.
+
 The [Artifactory](https://jfrog.com/artifactory/) Pipeline provider is used to interact with Artifactory Pipelines. The provider needs to be configured with the proper credentials before it can be used.
 
 Links to documentation for specific resources can be found in the table of contents to the left.
